@@ -1,0 +1,10 @@
+.env
+data/cache/*.gpkg
+data/*.gpkg
+docs/assets/*.png
+docs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
